@@ -1,4 +1,80 @@
 
+  <?php
+
+// Include functions.php
+require_once 'functions.php';
+
+// Course information stored in a PHP array
+$featuredCourses = [
+
+    [
+        "title" => "Web Development",
+        "description" => "Learn HTML, CSS, JavaScript, and modern web technologies.",
+        "image" => "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600",
+        "alt" => "Computer programming on a laptop",
+        "category" => [
+            "Name" => "Technology",
+            "Level" => "Beginner",
+            "Length" => "6 weeks"
+        ],
+        "url" => "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ],
+
+    [
+        "title" => "Mathematics",
+        "description" => "Explore algebra, calculus, statistics, and problem solving.",
+        "image" => "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=600",
+        "alt" => "Mathematical equations",
+        "category" => [
+            "Name" => "Science",
+            "Level" => "Beginner",
+            "Length" => "5 weeks"
+        ],
+        "url" => "https://www.khanacademy.org/math"
+    ],
+
+    [
+        "title" => "English Learning",
+        "description" => "Improve grammar, vocabulary, writing, and communication.",
+        "image" => "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600",
+        "alt" => "Notebook and pen for English study",
+        "category" => [
+            "Name" => "Language",
+            "Level" => "Beginner",
+            "Length" => "4 weeks"
+        ],
+        "url" => "https://www.bbc.co.uk/learningenglish"
+    ],
+
+    [
+        "title" => "PHP Development",
+        "description" => "Learn server-side programming and build dynamic websites.",
+        "image" => "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600",
+        "alt" => "Laptop showing a programming workspace",
+        "category" => [
+            "Name" => "Technology",
+            "Level" => "Intermediate",
+            "Length" => "4 weeks"
+        ],
+        "url" => "https://www.php.net/manual/en/"
+    ]
+
+];
+
+// Filter beginner courses
+$beginnerCourses = getCoursesByLevel($featuredCourses, "Beginner");
+
+// Create course summaries
+$courseSummaries = getCourseSummaries($featuredCourses);
+
+// Calculate total study weeks
+$totalWeeks = getTotalWeeks($featuredCourses);
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+
 <!DOCTYPE html>
 <html lang="en">
 
